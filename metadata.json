@@ -1,0 +1,6 @@
+{
+  "name": "AEROVA",
+  "description": "Cinematic luxury travel booking platform for discovering global destinations, comparing flights, booking stays, exploring tour packages, and interacting with a 3D world map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
